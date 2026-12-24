@@ -1,0 +1,11 @@
+nav{flex-wrap:wrap}main:focus{outline:0}main a{overflow-wrap:anywhere}
+.find{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;margin:14px 0}.find.ask{grid-template-columns:minmax(0,1fr) auto}
+.hit{padding:14px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}.hit p{margin:4px 0}.hit .row{margin:8px 0 0}
+.reader{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:36px;margin-top:16px}
+article{overflow-wrap:anywhere}article pre{white-space:pre-wrap;background:var(--desk);padding:10px 12px}article blockquote{margin:10px 0;padding-left:14px;border-left:3px solid var(--line);color:var(--soft)}
+.gone{color:var(--bad);text-decoration:underline dotted}.lock{font-size:.82rem;border:1px solid var(--line);border-radius:4px;padding:1px 7px;color:var(--soft)}.lock.shared{border-color:var(--act);color:var(--act)}
+.claim{margin:10px 0}.claim q{display:block;color:var(--soft);font-size:.92rem;margin:3px 0 0 14px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}code{overflow-wrap:anywhere}
+.stack .check{display:flex;gap:8px;align-items:start;margin:10px 0}.check input{width:auto;margin-top:5px}
+textarea.markdown{font:14px/1.6 ui-monospace,Menlo,Consolas,monospace}
+@media(max-width:760px){.reader,.pair{grid-template-columns:minmax(0,1fr);gap:18px}.find{grid-template-columns:minmax(0,1fr) auto}.find input{grid-column:1/-1}.find.ask input{grid-column:auto}nav a{padding:10px 9px}}
