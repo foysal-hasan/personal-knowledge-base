@@ -1,0 +1,161 @@
+{
+ "_note": "Synthetic, labelled by hand by the author of the sample notes. Small: use it to catch regressions, not to claim quality on real notes.",
+ "queries": [
+  {
+   "query": "how much does a garden plot cost",
+   "relevant": [
+    "projects/community-garden.md",
+    "projects/garden-budget.md"
+   ]
+  },
+  {
+   "query": "when does the new site go live",
+   "relevant": [
+    "projects/launch-checklist.md",
+    "projects/website-relaunch.md"
+   ]
+  },
+  {
+   "query": "loaf is too heavy inside",
+   "relevant": [
+    "home/sourdough.md"
+   ]
+  },
+  {
+   "query": "feeding the yeast culture",
+   "relevant": [
+    "home/starter-care.md"
+   ]
+  },
+  {
+   "query": "heating system lost pressure",
+   "relevant": [
+    "home/boiler.md"
+   ]
+  },
+  {
+   "query": "stop a leaking faucet",
+   "relevant": [
+    "home/leaks.md"
+   ]
+  },
+  {
+   "query": "what can Nadia not eat",
+   "relevant": [
+    "people/nadia-osei.md",
+    "people/dinner-guests.md"
+   ]
+  },
+  {
+   "query": "present ideas for my uncle",
+   "relevant": [
+    "people/uncle-ray.md"
+   ]
+  },
+  {
+   "query": "protect my files if the house burns down",
+   "relevant": [
+    "reference/backups.md"
+   ]
+  },
+  {
+   "query": "why am I tired in the morning",
+   "relevant": [
+    "reference/sleep.md"
+   ]
+  },
+  {
+   "query": "my espresso tastes acidic",
+   "relevant": [
+    "reference/coffee.md"
+   ]
+  },
+  {
+   "query": "travel document paperwork time",
+   "relevant": [
+    "reference/passport.md"
+   ]
+  },
+  {
+   "query": "holiday in Portugal",
+   "relevant": [
+    "reference/lisbon.md"
+   ]
+  },
+  {
+   "query": "hiring people fairly",
+   "relevant": [
+    "reference/interview-questions.md"
+   ]
+  },
+  {
+   "query": "running shorter meetings",
+   "relevant": [
+    "reference/meeting-habits.md"
+   ]
+  },
+  {
+   "query": "wood stain marks from metal",
+   "relevant": [
+    "home/oak-table.md"
+   ]
+  },
+  {
+   "query": "tyre pressure",
+   "relevant": [
+    "home/car.md"
+   ]
+  },
+  {
+   "query": "rsync command",
+   "relevant": [
+    "reference/backups.md"
+   ]
+  },
+  {
+   "query": "hardwax oil drying time",
+   "relevant": [
+    "home/oak-table.md",
+    "home/woodwork-tips.md"
+   ]
+  },
+  {
+   "query": "reading group schedule",
+   "relevant": [
+    "projects/book-club.md"
+   ]
+  }
+ ],
+ "conflicts": [
+  [
+   "projects/community-garden.md",
+   "projects/garden-budget.md"
+  ],
+  [
+   "projects/website-relaunch.md",
+   "projects/launch-checklist.md"
+  ],
+  [
+   "home/oak-table.md",
+   "home/woodwork-tips.md"
+  ]
+ ],
+ "mentions": [
+  [
+   "projects/garden-budget.md",
+   "projects/community-garden.md"
+  ],
+  [
+   "home/woodwork-tips.md",
+   "home/oak-table.md"
+  ],
+  [
+   "people/dinner-guests.md",
+   "people/nadia-osei.md"
+  ],
+  [
+   "people/dinner-guests.md",
+   "people/uncle-ray.md"
+  ]
+ ]
+}
